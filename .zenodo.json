@@ -1,0 +1,35 @@
+{
+  "title": "All-Sky Gaia DR4 Census of Two Black-Hole Catalog Blind Spots: Five Twin-MS-Excluded Lower-Mass-Gap M/K-Dwarf Binaries and Seven Dusty Galactic-Plane Dark-Remnant Candidates (AS-044)",
+  "upload_type": "dataset",
+  "description": "Open-data archive for Space Dealer Astronomy Study AS-044 (Slop Dealer Research Institute, Perth, WA, Australia). Systematically sweeps both all-sky blind spots of the official 126-star Gaia DR4 black-hole catalog (gaiadr4.bh_two_body_orbit): (1) Track A audits all 217 all-sky low-mass main-sequence primaries (m1 <= 0.85 M_sun or M_G >= 5.0) with m2 >= 2.0 M_sun in gaiadr4.nss_masses, blindly recovering 29 official DR4 BH rows, exposing a 40-star P < 150 d ecliptic-pole precession-alias trap (67.5% at |beta| > 60 deg), and isolating 5 uncatalogued, visually isolated (0 DR4 neighbors in 6 arcsec), twin-MS-excluded lower-mass-gap M/K-dwarf dark-remnant binaries anchored by Gaia DR4 3529448096281322368 (0.46 M_sun M0/M1V at b=+50.74 deg, m2=2.63 [2.08, 3.40] M_sun, M_W1=+5.24 excluding single/twin/triple MS by 12x-115x, 11.4 mmag flat across 66 months); (2) Track B sweeps all 11,369 high-mass AstroSpectroSB1 (627 omitted by nss_masses, including 6/6 teff=NULL dusty mid-plane stars) and 441 high-AMF Orbital binaries (32 omitted), blindly recovering Gaia-BHOI-046 and isolating 6 uncatalogued dusty-plane dark-remnant candidates plus bow-shock B1.5 II supergiant follow-up HD 240016, anchored by Gaia DR4 5327030555499756288 (b=-0.60 deg, teff=NULL, ap_rvs Teff=4,964 K, 20.8-sigma AstroSpectroSB1, 44 RVS transits, AMF=2.368 M_sun, f_spec=0.950 M_sun, m2=3.7-4.8 M_sun, 4.7 mmag flat vs a 2.91 mag Mira/LPV impostor control). Includes 10,000-draw Monte Carlo posteriors, 35 live 66-month ESA Gaia DR4 EpochPhotometry curves, 12 crisp 30x30 arcsec cutouts (min pixel_std=23.0), 3 publication figures (300 DPI), and a 16/16 pure-stdlib verification suite. Full paper: https://slopdealer.com/research/papers/as-044/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "dormant black hole",
+    "lower mass gap",
+    "M-dwarf",
+    "K-dwarf",
+    "Galactic plane",
+    "dust extinction",
+    "AstroSpectroSB1",
+    "nss_masses",
+    "ap_rvs",
+    "EpochPhotometry",
+    "HD 240016",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-044/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

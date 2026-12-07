@@ -1,0 +1,63 @@
+{
+  "study_id": "AS-044",
+  "repository": "space-dealer-dr4-bh-blindspot-massgap-and-dusty-giants",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "file_count": 11,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2611,
+      "sha256": "3f77635ebd08ed487271063714bbec018d128da58b43568b46311f3f0fa483e0"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 803,
+      "sha256": "8a6bf8900869ccffe01d7b9c92239f8db497678527ac4ab0b212645f677808c9"
+    },
+    {
+      "path": "figures/fig1_bh_blindspots_massgap_and_dusty_plane.png",
+      "bytes": 1455067,
+      "sha256": "4da12e50bccb478f7c60a1515c878e6ce2d7072d8b8d206fcf4517d9f8eb5bc0"
+    },
+    {
+      "path": "figures/fig2_live_66m_gaia_epoch_photometry_and_mc_masses.png",
+      "bytes": 908858,
+      "sha256": "53f41b35911a5763652075dfff3daf0f3918ee44f08060d21982348bfdee8a70"
+    },
+    {
+      "path": "figures/gold12_bh_blindspot_cutout_sheet.png",
+      "bytes": 2142009,
+      "sha256": "ebf4ff53ade212b72ee8a59e7bbbb8edf86a6e0d6a0f23213034c3a692b9f0cf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5244,
+      "sha256": "4452bbf27e39afd001a927d77a255d28c4fca5371d8443488a8f755712e75eb9"
+    },
+    {
+      "path": "tables/as044_track_a_massgap_audit.csv",
+      "bytes": 79243,
+      "sha256": "122bbaceb09014649c9e520b41262424814eabfedcdc0b2db89151ab5004f848"
+    },
+    {
+      "path": "tables/as044_track_b_dusty_nss_masses_blindspot.csv",
+      "bytes": 53503,
+      "sha256": "e2570555280181dc64bb63c51a699250670b37e35e3e6a615a8be0c89fbf53d4"
+    },
+    {
+      "path": "tables/gold12_bh_blindspot_survivors.csv",
+      "bytes": 15256,
+      "sha256": "839d660c7f492c6191e03889ff20d5b996d7ceb8e52272b086785d4ebc1b1e77"
+    },
+    {
+      "path": "verify_as044.py",
+      "bytes": 15930,
+      "sha256": "77a252ea550d1ce268419187c8f78bef0177a45042b02b616a54468ea6b3b79d"
+    }
+  ]
+}

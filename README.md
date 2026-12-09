@@ -5,6 +5,8 @@
 **License:** MIT
 **Paper URL:** https://slopdealer.com/research/papers/as-044/
 
+> **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data publication archive accompanies Space Dealer Study AS-044. Through a two-track 100% all-sky ESA Gaia Data Release 4 (DR4) systematic census, AS-044 exposes and sweeps both major blind spots of the official 126-star black-hole catalog `gaiadr4.bh_two_body_orbit`, delivering a zero-overlap **Gold 12 Portfolio** (`0` overlap with the `180`-ID Space Dealer Published Discovery Registry and `0` overlap with the `126`-ID `gaiadr4.bh_two_body_orbit` catalog):
@@ -33,3 +35,15 @@ python3 verify_as044.py
 ```
 
 Expected output: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 1 object with a specific SIMBAD type or at least five references: **1** is a catalogued object for which this study reports a property not listed in SIMBAD; its status is unchanged and the prior designation is credited below. 1 object presented in this study was also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `2008383302396655488` | HD 240016 (Gaia DR4 2008383302396655488) | HD 240016 | star | 23 | Status unchanged. Named in the original text as HD 240016. |
+
+Object also reported in an earlier study of this programme:
+
+- `3529448096281322368`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).

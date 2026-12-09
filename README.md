@@ -9,6 +9,8 @@
 
 > **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 5 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data publication archive accompanies Space Dealer Study AS-044. Through a two-track 100% all-sky ESA Gaia Data Release 4 (DR4) systematic census, AS-044 exposes and sweeps both major blind spots of the official 126-star black-hole catalog `gaiadr4.bh_two_body_orbit`, delivering a zero-overlap **Gold 12 Portfolio** (`0` overlap with the `180`-ID Space Dealer Published Discovery Registry and `0` overlap with the `126`-ID `gaiadr4.bh_two_body_orbit` catalog):
@@ -49,6 +51,18 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 Object also reported in an earlier study of this programme:
 
 - `3529448096281322368`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 5 objects of this study are affected: for **5** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `1196807244218107136` | Gaia DR4 1196807244218107136 | Unchanged: Under Review (No Velocity Constraint) | The astrometric orbit fails the period-dependent parallax-significance cut (S/N 11.3, needs 23.8), and the companion mass assumes the primary mass; radial velocities are needed. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 11.3 against 23.8 needed), so it is a lower-confidence orbit. |
+| `1339962382546739072` | Gaia DR4 1339962382546739072 | Unchanged: Under Review (No Velocity Constraint) | The astrometric orbit fails the period-dependent parallax-significance cut (S/N 16.4, needs 25.4), and the companion mass assumes the primary mass; radial velocities are needed. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 16.4 against 25.4 needed), so it is a lower-confidence orbit. |
+| `170638951891228800` | Gaia DR4 170638951891228800 | Unchanged: Under Review (No Velocity Constraint) | The astrometric orbit fails the period-dependent parallax-significance cut (S/N 7.3, needs 17.0); faint, high-eccentricity orbit-only solutions are the class most prone to spurious fits. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.3 against 17.0 needed), so it is a lower-confidence orbit. |
+| `3529448096281322368` | Gaia DR4 3529448096281322368 | Unchanged: Under Review (No Velocity Constraint) | The astrometric orbit fails the period-dependent parallax-significance cut (S/N 9.4, needs 29.5) and the mass assumes a 0.46 Msun primary; first reported in AS-014. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 9.4 against 29.5 needed), so it is a lower-confidence orbit. |
+| `880143291210905600` | Gaia DR4 880143291210905600 | Unchanged: Under Review (No Velocity Constraint) | The astrometric orbit fails the period-dependent parallax-significance cut (S/N 11.5, needs 16.3), and the companion mass assumes the primary mass. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 11.5 against 16.3 needed), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 

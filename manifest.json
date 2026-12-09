@@ -6,13 +6,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2611,
-      "sha256": "3f77635ebd08ed487271063714bbec018d128da58b43568b46311f3f0fa483e0"
+      "bytes": 2551,
+      "sha256": "44ba2ac52ab9549b5fee68bd6e50aac9c632b2d454974b73d6657f2e42054226"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 803,
-      "sha256": "8a6bf8900869ccffe01d7b9c92239f8db497678527ac4ab0b212645f677808c9"
+      "bytes": 743,
+      "sha256": "1e4e70909d6940f8b642f10d4b6fd0fc93bb47c6a8c8e01a920c4b1a52233a85"
     },
     {
       "path": "figures/fig1_bh_blindspots_massgap_and_dusty_plane.png",
@@ -36,8 +36,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6933,
-      "sha256": "8036889dac089643ef63d1d8694c0783d758931d6063fd7aaf02242d0df556d6"
+      "bytes": 7411,
+      "sha256": "c276090dcb3395b380a38a795f8c092003f5c6f025b92356c86a838232af9cc3"
     },
     {
       "path": "tables/as044_track_a_massgap_audit.csv",

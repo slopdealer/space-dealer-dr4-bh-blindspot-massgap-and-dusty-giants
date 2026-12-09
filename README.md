@@ -1,4 +1,6 @@
-# Space Dealer Study AS-044: All-Sky Gaia DR4 Census of Two Black-Hole Catalog Blind Spots (Lower-Mass-Gap M/K-Dwarf Binaries and Dusty Galactic-Plane Dark-Remnant Candidates)
+# Massive Unseen Companions to M/K Dwarfs and Dusty Galactic-Plane Giants Outside the Gaia DR4 Black-Hole Catalogue (AS-044)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
 **Study ID:** AS-044
@@ -47,3 +49,7 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 Object also reported in an earlier study of this programme:
 
 - `3529448096281322368`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the SIMBAD database and the VizieR catalogue service, operated at CDS, Strasbourg. Earlier designations and papers for individual objects are credited in the tables and notes above.

@@ -320,7 +320,7 @@ def main() -> int:
     # 15. Strict LF line endings across all text files (0 CRLF)
     text_exts = {".md", ".json", ".cff", ".csv", ".py", ".txt", ""}
     crlf_files = []
-    for p in sorted(ROOT.rglob("*")):
+    for p in sorted([q for q in ROOT.rglob("*") if ".git" not in q.parts]):
         if p.is_file() and p.suffix.lower() in text_exts:
             if b"\r\n" in p.read_bytes():
                 crlf_files.append(p.relative_to(ROOT).as_posix())
@@ -329,7 +329,7 @@ def main() -> int:
     # 16. Zero forbidden tokens, em-dashes, prose double-hyphens, or path leaks
     leaks = []
     compiled = [(pat, re.compile(pat, re.IGNORECASE)) for pat in FORBIDDEN_PATTERNS]
-    for p in sorted(ROOT.rglob("*")):
+    for p in sorted([q for q in ROOT.rglob("*") if ".git" not in q.parts]):
         if p.is_file() and p.suffix.lower() in text_exts:
             txt = p.read_text(encoding="utf-8")
             for pat, rx in compiled:

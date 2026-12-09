@@ -7,9 +7,9 @@
 **License:** MIT
 **Paper URL:** https://slopdealer.com/research/papers/as-044/
 
-> **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
-> **Standard checks notice (9 December 2026).** Notes are added for 5 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+> **Standard checks notice (9 December 2026).** Notes are added for 5 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
 ## Overview
 
